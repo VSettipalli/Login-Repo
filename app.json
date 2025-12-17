@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "myproject",
+    "slug": "myproject",
+    "version": "1.0.0",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "This app uses Face ID to securely authenticate the user."
+        }
+      ],
+      "expo-font"
+    ],
+    "ios": {
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "This app uses Face ID to securely authenticate the user."
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d0e58f1d-3d5b-4e73-bde1-7b7dcb7ccadd"
+      }
+    }
+  }
+}
+
